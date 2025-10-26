@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Light Theme Colors -->
+    <color name="md_theme_primary">#1E1E1E</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#E0E0E0</color>
+    <color name="md_theme_onPrimaryContainer">#1A1A1A</color>
+    
+    <color name="md_theme_secondary">#4A4A4A</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#D4D4D4</color>
+    <color name="md_theme_onSecondaryContainer">#2E2E2E</color>
+    
+    <color name="md_theme_tertiary">#6E6E6E</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#F5F5F5</color>
+    <color name="md_theme_onTertiaryContainer">#3C3C3C</color>
+    
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+    
+    <color name="md_theme_background">#FAFAFA</color>
+    <color name="md_theme_onBackground">#1A1A1A</color>
+    
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_onSurface">#1A1A1A</color>
+    <color name="md_theme_surfaceVariant">#E7E7E7</color>
+    <color name="md_theme_onSurfaceVariant">#464646</color>
+    
+    <color name="md_theme_outline">#767676</color>
+    <color name="md_theme_outlineVariant">#C6C6C6</color>
+    
+    <!-- Legacy colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

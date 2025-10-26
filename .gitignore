@@ -1,0 +1,71 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.idea/
+.gradle/
+/build/
+/captures/
+*/build/
+*.log
+*.keystore
+*.hprof
+*.orig
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+
+# Secrets / keys
+*.jks
+*.p12
+*.pem
+*.der
+keystore.properties
+secrets.properties
+*.env
+.env.local
+.env.*
+
+# Firebase / Google services
+**/google-services.json
+/google-services.json
+
+# Local databases
+*.sqlite
+*.db
+*.db-shm
+*.db-wal
+
+# Coverage / reports
+coverage/
+jacoco.exec
+*.coverage
+
+# Node artifacts (if any)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+
+# Misc
+.gradle-test-kit/
+*.class

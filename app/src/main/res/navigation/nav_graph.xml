@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home Fragment - Shows folders and files at root level -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.nodal.ui.home.HomeFragment"
+        android:label="Taskly" />
+
+    <!-- Folder Fragment - Shows contents of a specific folder -->
+    <fragment
+        android:id="@+id/folderFragment"
+        android:name="com.example.nodal.ui.folder.FolderFragment"
+        android:label="Folder" />
+
+    <!-- Note Fragment - Create and edit notes -->
+    <fragment
+        android:id="@+id/noteFragment"
+        android:name="com.example.nodal.ui.note.NoteFragment"
+        android:label="Note" />
+
+    <!-- Todo Fragment - View and manage todo list -->
+    <fragment
+        android:id="@+id/todoFragment"
+        android:name="com.example.nodal.ui.todo.TodoFragment"
+        android:label="To-Do" />
+
+    <!-- Kanban Fragment - View and manage kanban board -->
+    <fragment
+        android:id="@+id/kanbanFragment"
+        android:name="com.example.nodal.ui.kanban.KanbanFragment"
+        android:label="Kanban" />
+
+    <!-- Search Fragment - Search across all items -->
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.example.nodal.ui.search.SearchFragment"
+        android:label="Search" />
+
+    <!-- Settings Fragment - App settings -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.nodal.ui.settings.SettingsFragment"
+        android:label="Settings" />
+
+</navigation>
